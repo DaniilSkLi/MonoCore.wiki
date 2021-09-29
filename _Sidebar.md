@@ -1,1 +1,1 @@
-* [Home](../wiki)
+* [Home](https://github.com/DaniilSkLi/MonoCore/wiki)
